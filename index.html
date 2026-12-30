@@ -1,0 +1,470 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Mehak ❤️ Happy New Year 2027</title>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:linear-gradient(135deg,#160b24,#35102f,#160b24);color:white;font-family:Poppins,sans-serif;overflow-x:hidden}
+#particles{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.heart{position:absolute;bottom:-30px;color:#ff8dbb;animation:float 9s linear infinite;opacity:.7}
+@keyframes float{0%{transform:translateY(0) rotate(0);opacity:0}20%{opacity:.8}100%{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+section{position:relative;z-index:1;padding:85px 20px;text-align:center}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.tag{border:1px solid #ff9cc7;padding:9px 22px;border-radius:30px;color:#ffb8d5;font-size:11px;letter-spacing:3px;margin-bottom:28px}
+h1{font-family:'Dancing Script',cursive;font-size:clamp(65px,12vw,115px);color:#ffb5d2;text-shadow:0 0 30px #ff4e9b}
+.hero h2{font-size:clamp(22px,5vw,36px);font-weight:300;margin:10px 0}
+.hero p{max-width:550px;color:#e6c9dd;line-height:2;margin:15px auto 30px;font-size:14px}
+button{border:none;padding:14px 30px;border-radius:30px;background:linear-gradient(90deg,#ff65a5,#d74dcb);color:white;font-family:inherit;font-size:14px;font-weight:600;cursor:pointer;box-shadow:0 0 25px #ff4e9b66;transition:.3s}
+button:hover{transform:translateY(-4px) scale(1.04);box-shadow:0 0 35px #ff4e9b}
+.scroll{margin-top:50px;font-size:12px;color:#cda9c8;letter-spacing:2px}
+.heading{font-family:'Dancing Script',cursive;font-size:clamp(40px,7vw,57px);color:#ffafd0;margin-bottom:15px}
+.subtitle{color:#d9b8d3;font-size:14px;margin-bottom:40px;line-height:1.9}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;max-width:1000px;margin:auto}
+.card{background:linear-gradient(145deg,#ffffff13,#ffffff05);border:1px solid #ffafd033;border-radius:20px;padding:28px 22px;transition:.3s;text-align:left}
+.card:hover{transform:translateY(-7px);border-color:#ff8ebd;box-shadow:0 10px 35px #ff5b9c22}
+.emoji{font-size:30px;margin-bottom:15px}
+.card h3{color:#ffb5d2;font-size:18px;margin-bottom:12px}
+.card p{font-size:13px;line-height:2;color:#e4cbdc}
+.story{max-width:750px;margin:auto;background:#ffffff0b;border:1px solid #ff9bc644;padding:35px 25px;border-radius:25px;text-align:left}
+.story p{color:#efd6e5;line-height:2.1;font-size:14px;margin-bottom:20px}
+.story p:last-child{margin:0}
+.highlight{color:#ffafd0!important;font-weight:500}
+.love-note{max-width:680px;margin:auto;padding:35px 28px;background:linear-gradient(145deg,#ffffff15,#ffffff05);border:1px solid #ff9bc655;border-radius:25px;box-shadow:0 10px 40px #ff4e9b15}
+.love-note h3{font-family:'Dancing Script',cursive;font-size:37px;color:#ffafd0;margin-bottom:25px}
+.love-note p{color:#f1dce9;font-size:14px;line-height:2.1;margin-bottom:18px}
+.special-box,.surprise{max-width:680px;margin:auto;padding:40px 28px;background:linear-gradient(135deg,#702c60,#35153f);border-radius:25px;border:1px solid #ff9bc655;box-shadow:0 10px 40px #ff4e9b20}
+.special-box p,.surprise p{color:#f5d6e8;line-height:2.1;font-size:14px;margin:20px 0}
+.special-title{font-family:'Dancing Script',cursive;font-size:clamp(35px,7vw,48px);color:#ffafd0;margin-bottom:20px}
+.letter{max-width:680px;margin:30px auto 0;padding:30px;border:1px solid #ff9bc655;border-radius:22px;background:#ffffff0b;line-height:2;color:#f4dce9;font-size:14px;display:none;animation:appear .8s ease}
+@keyframes appear{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.letter h3{font-family:'Dancing Script',cursive;font-size:35px;color:#ffafd0;margin-bottom:20px}
+#secret{display:none;margin-top:30px;animation:appear 1.2s ease}
+#secret h2{font-family:'Dancing Script',cursive;font-size:clamp(38px,8vw,65px);color:#ffafd0;text-shadow:0 0 25px #ff4e9b;margin-bottom:15px}
+#secret p{font-size:15px;color:#ffe0ee}
+.video-box{max-width:680px;margin:auto;padding:40px 25px;background:linear-gradient(135deg,#702c60,#35153f);border-radius:25px;border:1px solid #ff9bc655;box-shadow:0 10px 40px #ff4e9b20}
+.video-box p{color:#f5d6e8;line-height:2;font-size:14px;margin:20px 0}
+.video-icon{font-size:55px;margin-bottom:15px}
+footer{position:relative;z-index:1;text-align:center;padding:40px 15px;color:#cda9c8;font-size:12px;border-top:1px solid #ffffff15;line-height:2}
+footer span{color:#ff86b5}
+
+/* ANIMATION POPUP */
+.video-modal{display:none;position:fixed;inset:0;z-index:9999;background:#100817ed;justify-content:center;align-items:center;padding:20px}
+.video-close{position:absolute;top:15px;right:20px;z-index:10001;font-size:30px;color:white;background:#ffffff22;box-shadow:none;padding:5px 14px}
+.animation-frame{width:min(1100px,96vw);height:min(850px,90vh);border:2px solid #ffafd0;border-radius:18px;overflow:hidden;box-shadow:0 0 35px #ff4e9b77;background:#17121a;position:relative}
+.room{width:100%;height:100%;position:relative;display:flex;justify-content:center;align-items:center;overflow:hidden;background:radial-gradient(ellipse at 50% 55%,#76513b55,transparent 55%),linear-gradient(135deg,#241b22,#392a2a 55%,#17131b);font-family:Georgia,serif;color:white}
+.room:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 15%,#ffc47722,transparent 40%);pointer-events:none}
+.lamp{position:absolute;top:0;left:50%;width:180px;height:180px;transform:translateX(-50%);background:radial-gradient(circle,#ffd18c35,transparent 70%);filter:blur(15px)}
+.photo{position:absolute;width:145px;height:175px;padding:9px 9px 27px;background:#f5e8d4;box-shadow:0 12px 35px #0009;border:2px solid #a77b4e;z-index:2}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo-one{top:9%;left:9%;transform:rotate(-9deg)}
+.photo-two{top:12%;right:10%;transform:rotate(8deg)}
+.photo-three{top:42%;right:6%;width:125px;height:150px;transform:rotate(-5deg)}
+.laptop-area{position:relative;width:min(760px,90vw);z-index:5;margin-top:55px}
+.laptop-screen{width:100%;aspect-ratio:16/10;background:#090b12;border:13px solid #25252b;border-bottom:19px solid #15151a;border-radius:17px 17px 7px 7px;box-shadow:0 0 0 2px #777,0 0 35px #ffb66c22,0 25px 65px #000b;overflow:hidden;position:relative}
+.camera{position:absolute;top:-8px;left:50%;transform:translateX(-50%);width:5px;height:5px;border-radius:50%;background:#777;z-index:10}
+.laptop-base{width:108%;height:17px;margin-left:-4%;background:linear-gradient(#999,#333 35%,#777);border-radius:2px 2px 35px 35px;box-shadow:0 18px 30px #0009}
+.laptop-base:after{content:"";display:block;width:17%;height:5px;margin:auto;background:#444;border-radius:0 0 10px 10px}
+.screen-scene{position:absolute;inset:0;overflow:hidden;background:linear-gradient(to bottom,#080d29 0%,#17204a 42%,#54345a 75%,#e18a6c 100%);animation:skyGlow 10s ease-in-out infinite alternate}
+@keyframes skyGlow{from{filter:brightness(.8)}to{filter:brightness(1.2)}}
+.stars{position:absolute;inset:0;background-image:radial-gradient(2px 2px at 10% 20%,white,transparent),radial-gradient(2px 2px at 25% 12%,white,transparent),radial-gradient(2px 2px at 44% 22%,white,transparent),radial-gradient(2px 2px at 60% 10%,white,transparent),radial-gradient(2px 2px at 78% 24%,white,transparent),radial-gradient(2px 2px at 90% 13%,white,transparent),radial-gradient(1px 1px at 35% 35%,white,transparent),radial-gradient(2px 2px at 70% 40%,white,transparent);animation:twinkle 3s infinite alternate}
+@keyframes twinkle{from{opacity:.4}to{opacity:1}}
+.moon{position:absolute;width:55px;height:55px;right:13%;top:9%;border-radius:50%;background:#fff2cf;box-shadow:0 0 25px #fff1c8,0 0 65px #fff3bd77}
+.city{position:absolute;bottom:20%;width:100%;height:33%;display:flex;align-items:flex-end;justify-content:space-around}
+.building{width:9%;background:linear-gradient(90deg,#10182e,#283653,#10172b);position:relative;box-shadow:inset -5px 0 #070c1c}
+.building:nth-child(1){height:65%}.building:nth-child(2){height:95%}.building:nth-child(3){height:75%}.building:nth-child(4){height:100%}.building:nth-child(5){height:58%}.building:nth-child(6){height:80%}.building:nth-child(7){height:68%}.building:nth-child(8){height:90%}
+.building:after{content:"";position:absolute;inset:8px 5px;background:repeating-linear-gradient(to bottom,#ffd47b 0px,#ffd47b 4px,transparent 4px,transparent 13px);opacity:.6}
+.water{position:absolute;bottom:0;height:21%;width:100%;background:linear-gradient(#26395c,#071629);overflow:hidden}
+.water:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(170deg,transparent 0px,transparent 9px,#b4d8ff22 10px,transparent 13px);animation:waves 4s linear infinite}
+@keyframes waves{from{transform:translateX(-20px)}to{transform:translateX(20px)}}
+.wheel{position:absolute;right:8%;bottom:20%;width:90px;height:90px;border:2px solid #e7b7a0;border-radius:50%;animation:rotateWheel 18s linear infinite;z-index:2}
+.wheel:before,.wheel:after{content:"";position:absolute;background:#e7b7a0;left:50%;top:0;width:2px;height:100%;transform:translateX(-50%)}
+.wheel:after{transform:translateX(-50%) rotate(90deg)}
+.wheel-center{position:absolute;width:9px;height:9px;background:#fff;border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%)}
+@keyframes rotateWheel{to{transform:rotate(360deg)}}
+.romantic-lines{position:absolute;top:5%;left:0;width:100%;text-align:center;z-index:8;padding:0 10px}
+.romantic-lines p{position:absolute;width:100%;left:0;font-size:clamp(11px,2.1vw,17px);letter-spacing:1px;color:#ffe8d0;text-shadow:0 0 8px #ffb77b,0 0 18px #ff8c9c;opacity:0;animation:romanticText 15s infinite}
+.romantic-lines p:nth-child(2){animation-delay:5s}.romantic-lines p:nth-child(3){animation-delay:10s}
+@keyframes romanticText{0%,5%{opacity:0;transform:translateY(12px)}12%,28%{opacity:1;transform:translateY(0)}35%,100%{opacity:0;transform:translateY(-10px)}}
+.couple-stage{position:absolute;bottom:17%;left:50%;width:210px;height:165px;transform:translateX(-50%);perspective:700px;z-index:4;animation:coupleJourney 14s ease-in-out infinite}
+@keyframes coupleJourney{0%,10%{transform:translateX(-50%) translateY(0) scale(.85)}45%,70%{transform:translateX(-50%) translateY(-4px) scale(1)}100%{transform:translateX(-50%) translateY(0) scale(.85)}}
+.couple{position:absolute;bottom:0;width:100%;height:150px;display:flex;justify-content:center;align-items:flex-end;transform-style:preserve-3d}
+.person{position:relative;width:65px;height:145px;transform-style:preserve-3d;animation:personBounce .7s ease-in-out infinite alternate}
+.person.girl{margin-left:-4px;animation-delay:.35s}
+@keyframes personBounce{from{transform:translateY(0) rotateY(-5deg)}to{transform:translateY(-4px) rotateY(5deg)}}
+.head{position:absolute;top:2px;left:13px;width:43px;height:48px;border-radius:48% 48% 43% 43%;background:linear-gradient(110deg,#ffe0bd,#e9b08d 50%,#bd795c);box-shadow:inset -6px -3px 8px #8c4d3d77,5px 7px 12px #0007;z-index:5}
+.hair{position:absolute;top:-6px;left:-3px;width:48px;height:24px;border-radius:60% 60% 25% 25%;background:linear-gradient(110deg,#38241d,#100d0d 65%);box-shadow:inset -5px -3px 5px #0008;z-index:1}
+.girl .hair{width:49px;height:19px;left:-3px;top:-5px;border-radius:50% 50% 30% 30%;background:linear-gradient(100deg,#351a19,#100a0c 70%);z-index:1}
+.girl .hair:before,.girl .hair:after{content:"";position:absolute;top:12px;width:9px;height:39px;background:linear-gradient(90deg,#100a0c,#46211f,#160b0d);border-radius:0 0 9px 9px;z-index:1}
+.girl .hair:before{left:0;transform:rotate(3deg)}.girl .hair:after{right:0;transform:rotate(-3deg)}
+.face{position:absolute;inset:0;z-index:10;pointer-events:none}
+.eye{position:absolute;top:23px;width:5px;height:6px;border-radius:50%;background:#24110e;z-index:12;box-shadow:0 0 1px #000}
+.eye.left{left:10px}.eye.right{right:10px}
+.eye:after{content:"";position:absolute;width:2px;height:2px;top:1px;left:1px;background:white;border-radius:50%}
+.nose{position:absolute;left:19px;top:28px;width:6px;height:5px;border-radius:50%;background:#c98268;z-index:13;border-bottom:1px solid #96533f}
+.smile{position:absolute;left:16px;top:35px;width:12px;height:6px;border-bottom:2px solid #873e42;border-radius:50%;z-index:13}
+.face:before,.face:after{content:"";position:absolute;top:32px;width:7px;height:4px;border-radius:50%;background:#ed8f88;opacity:.7}
+.face:before{left:5px}.face:after{right:5px}
+.name-tag{position:absolute;top:-22px;left:50%;transform:translateX(-50%);font-family:Arial,sans-serif;font-size:10px;font-weight:bold;letter-spacing:2px;color:#ffe6b8;text-shadow:0 0 8px #ffc477,0 2px 5px #000;white-space:nowrap;z-index:20}
+.neck{position:absolute;left:28px;top:43px;width:13px;height:15px;background:linear-gradient(90deg,#b8785e,#f2c29d);z-index:2}
+.torso{position:absolute;top:53px;left:7px;width:55px;height:53px;border-radius:14px 14px 9px 9px;background:linear-gradient(105deg,#14263e,#456c99 45%,#152843);box-shadow:inset -7px -4px 9px #06101f,5px 7px 10px #0008;z-index:3}
+.girl .torso{background:linear-gradient(105deg,#792349,#ed8ab0 45%,#702043);border-radius:14px 14px 8px 8px}
+.arm{position:absolute;top:59px;width:14px;height:43px;border-radius:15px;background:linear-gradient(90deg,#bd8065,#f0c09e,#a96750);transform-origin:top center;z-index:4;box-shadow:2px 3px 5px #0006}
+.boy .arm.holding{right:-5px;transform:rotate(-43deg)}.girl .arm.holding{left:-4px;transform:rotate(43deg)}
+.boy .arm.free{left:-1px;transform:rotate(22deg)}.girl .arm.free{right:-1px;transform:rotate(-22deg)}
+.hand{position:absolute;top:94px;width:13px;height:13px;border-radius:50%;background:linear-gradient(120deg,#ffe0bd,#bd795c);z-index:8}
+.boy .hand{right:-11px}.girl .hand{left:-11px}
+.legs{position:absolute;top:101px;left:14px;display:flex;gap:7px;z-index:2}
+.leg{position:relative;width:15px;height:40px;border-radius:6px;background:linear-gradient(90deg,#101b2a,#344c69,#0a1220);transform-origin:top center;animation:walkLeg .7s ease-in-out infinite alternate}
+.leg:nth-child(2){animation-delay:.35s}
+.girl .leg{background:linear-gradient(90deg,#85254d,#dc719b,#72203f)}
+@keyframes walkLeg{from{transform:rotate(-18deg)}to{transform:rotate(18deg)}}
+.leg:after{content:"";position:absolute;bottom:-2px;left:-3px;width:22px;height:9px;border-radius:10px;background:linear-gradient(#f5e7d8,#8f8b91)}
+.girl .leg:after{background:linear-gradient(#fff0f4,#d38aa4)}
+.couple-shadow{position:absolute;bottom:-3px;left:50%;width:120px;height:13px;border-radius:50%;background:#0008;filter:blur(6px);transform:translateX(-50%)}
+.room .heart{position:absolute;top:-13px;left:50%;font-size:21px;color:#ff779d;animation:heartFloat 2s ease-in-out infinite;bottom:auto;opacity:1}
+@keyframes heartFloat{0%,100%{transform:translate(-50%,0) scale(.9);opacity:.7}50%{transform:translate(-50%,-15px) scale(1.2);opacity:1}}
+.year-label{position:absolute;top:12%;width:100%;text-align:center;font-size:clamp(19px,4vw,32px);letter-spacing:4px;color:#fff1d4;text-shadow:0 0 15px #ffc77c;animation:yearFade 14s infinite}
+@keyframes yearFade{0%,8%{opacity:0;transform:translateY(15px)}15%,38%{opacity:1;transform:translateY(0)}48%,100%{opacity:0;transform:translateY(-15px)}}
+.year-transition{position:absolute;top:27%;width:100%;text-align:center;font-size:clamp(20px,5vw,42px);font-weight:bold;color:#fff2d2;text-shadow:0 0 20px #ffcf7d,0 0 40px #ff8a66;opacity:0;animation:transitionYear 14s infinite}
+@keyframes transitionYear{0%,30%{opacity:0;transform:scale(.7)}38%,62%{opacity:1;transform:scale(1)}70%,100%{opacity:0;transform:scale(1.2)}}
+.final-message{position:absolute;top:23%;width:100%;text-align:center;font-size:clamp(22px,5vw,42px);font-weight:bold;letter-spacing:2px;color:#ffe6a9;text-shadow:0 0 15px #ffb347,0 0 35px #ff6c70;opacity:0;animation:finalText 14s infinite}
+@keyframes finalText{0%,65%{opacity:0;transform:scale(.7)}73%,95%{opacity:1;transform:scale(1)}100%{opacity:0}}
+.love-message{position:absolute;bottom:7%;width:100%;text-align:center;font-size:clamp(10px,2vw,15px);letter-spacing:2px;color:#ffe5d6;text-shadow:0 0 10px #ffb6a1;opacity:0;animation:loveFade 14s infinite}
+@keyframes loveFade{0%,72%{opacity:0}80%,95%{opacity:1}100%{opacity:0}}
+.firework{position:absolute;width:5px;height:5px;border-radius:50%;background:#fff2b3;box-shadow:0 0 0 5px #ffb84d33,0 0 0 10px #ffb84d22,0 0 25px 10px #ffb84d;opacity:0;animation:explode 2s ease-out infinite}
+.firework.one{top:25%;left:20%;animation-delay:9s}.firework.two{top:35%;right:20%;animation-delay:10s}.firework.three{top:15%;left:70%;animation-delay:11s}
+@keyframes explode{0%{transform:scale(.1);opacity:0}20%{transform:scale(1);opacity:1}100%{transform:scale(3);opacity:0}}
+.desk{position:absolute;bottom:7%;width:100%;height:25px;background:linear-gradient(#81573e,#38251d);box-shadow:0 -8px 20px #0006;z-index:6}
+.desk:before{content:"";position:absolute;top:0;width:100%;height:4px;background:#bd8a5e}
+.plant{position:absolute;bottom:9%;left:3%;width:55px;height:85px;z-index:3}
+.plant:before{content:"";position:absolute;bottom:0;left:9px;width:38px;height:30px;background:linear-gradient(#a66a42,#51311f);border-radius:3px 3px 13px 13px}
+.plant:after{content:"🌿";position:absolute;bottom:22px;left:-5px;font-size:55px}
+
+@media(max-width:650px){
+section{padding:65px 18px}
+.card{text-align:center}
+.story{text-align:center;padding:27px 20px}
+.love-note{padding:27px 20px}
+.special-box{padding:30px 20px}
+.letter{padding:22px}
+.video-box{padding:30px 20px}
+.video-modal{padding:8px}
+.animation-frame{width:100%;height:78vh}
+.photo{width:85px;height:110px;padding:5px 5px 18px}
+.photo-three{width:75px;height:95px}
+.photo-one{left:3%}.photo-two{right:3%}.photo-three{right:2%;top:37%}
+.laptop-area{width:94vw;margin-top:40px}
+.laptop-screen{border-width:7px;border-bottom-width:12px}
+.couple-stage{transform:translateX(-50%) scale(.75);transform-origin:bottom center}
+.plant{transform:scale(.7);transform-origin:bottom left}
+}
+</style>
+</head>
+
+<body>
+<div id="particles"></div>
+
+<section class="hero">
+<div class="tag">A LITTLE SURPRISE FOR YOU ✨</div>
+<h1>Hey Mehak ❤️</h1>
+<h2>Happy New Year 2027</h2>
+<p>Ek naye saal ki shuruaat par tumhare liye kuch special likha hai. Kuch yaadein, kuch feelings, kuch wishes aur bahut saari dil ki baatein. 💗</p>
+<button onclick="goTo('journey')">Open Your Surprise ✨</button>
+<div class="scroll">SCROLL DOWN ↓</div>
+</section>
+
+<section id="journey">
+<div class="heading">Our Little Journey ❤️</div>
+<p class="subtitle">Har relationship ki apni ek kahani hoti hai... Aur hamari kahani bhi kuch alag si hai.</p>
+<div class="story">
+<p>Pata hai Mehak, jab main hamare rishte ke baare mein sochta hoon, toh sirf achhe moments hi nahi, balki woh chhoti-chhoti baatein bhi yaad aati hain jo kabhi hamare chehre par smile laati thi.</p>
+<p>Hamare beech pyaar bhi tha, nok-jhok bhi thi, kabhi hasi-mazaak, kabhi chhoti-chhoti ladai, aur kabhi aisi misunderstandings jinhone humein ek doosre se door kar diya.</p>
+<p>Kabhi gusse mein kuch aisa keh diya jo nahi kehna chahiye tha, kabhi ek doosre ko samajhne mein der ho gayi. Aur phir zindagi mein ek aisa waqt bhi aaya jab hamara rishta breakup tak pahunch gaya.</p>
+<p>Lekin main maanta hoon ki har experience humein kuch na kuch sikha kar jaata hai. Hamari galtiyan bhi humein better insaan banna sikha sakti hain.</p>
+<p class="highlight">Main nahi chahta ki hum apne past ko sirf dard ke saath yaad karein. Jo achha tha, use ek beautiful memory ki tarah sambhal kar rakhein, aur jo galat hua usse seekhein.</p>
+<p>Aakhir mein, kisi bhi rishte mein sirf pyaar hi nahi, balki respect, trust, understanding aur patience bhi zaroori hote hain. ❤️</p>
+</div>
+</section>
+
+<section>
+<div class="heading">A Few Things I Wish For Us 🌸</div>
+<p class="subtitle">Aane wale saalon ke liye kuch dil se nikli wishes...</p>
+<div class="cards">
+<div class="card"><div class="emoji">🤝</div><h3>More Understanding</h3><p>Aane wale waqt mein hum ek doosre ko aur achhe se samjhein. Bina baat ko badhaye, ek doosre ki feelings ko samajhne ki koshish karein.</p></div>
+<div class="card"><div class="emoji">🕊️</div><h3>No More Unnecessary Fights</h3><p>Agar kabhi disagreement ho bhi jaaye, toh ego se zyada hamare beech ki understanding important ho. Gusse se nahi, pyaar se baat suljhe.</p></div>
+<div class="card"><div class="emoji">💗</div><h3>Never Lose Respect</h3><p>Chahe situation kaisi bhi ho, ek doosre ki respect kabhi kam na ho. Words aur actions dono mein care bani rahe.</p></div>
+<div class="card"><div class="emoji">🌷</div><h3>Beautiful Memories</h3><p>Kaash aane wale saalon mein hum aur bhi khoobsurat memories banayein, jinko yaad karke kabhi bhi chehre par smile aa jaaye.</p></div>
+<div class="card"><div class="emoji">✨</div><h3>Grow Together</h3><p>Ek doosre ke dreams ko support karein, ek doosre ki success par genuinely khush ho, aur life mein hamesha aage badhein.</p></div>
+<div class="card"><div class="emoji">🫶</div><h3>Choose Peace</h3><p>Rishte mein jeetna ya haarna important nahi hota. Important hota hai ek doosre ko samajhna aur saath mein peace feel karna.</p></div>
+</div>
+</section>
+
+<section id="sorry">
+<div class="heading">Sorry From My Heart 🥺</div>
+<p class="subtitle">Kuch baatein hain jo main dil se kehna chahta hoon...</p>
+<div class="love-note">
+<h3>Dear Mehak... 💗</h3>
+<p>Sabse pehle, I am really really sorry. Mujhe pata hai ki kabhi-kabhi maine gusse mein tumse aisi baatein keh di hongi jo mujhe bilkul nahi kehni chahiye thi.</p>
+<p>Kabhi tum par gussa kiya, kabhi tumhari baat samajhne ke bajaye apni baat manwane ki koshish ki, kabhi apne words se tumhe hurt kiya aur kabhi tumhari feelings ko utni importance nahi di jitni deni chahiye thi.</p>
+<p>Shayad us waqt mujhe apni galti ka ehsaas nahi hua, lekin aaj sochta hoon toh lagta hai ki mujhe thoda aur patiently tumhari baat sunni chahiye thi. Thoda aur pyaar se baat karni chahiye thi.</p>
+<p>Agar meri kisi baat ne tumhari aankhon mein aansu laaye, agar mere gusse ne tumhara dil dukhaya, ya meri wajah se tum kabhi akeli ya unwanted feel hui, toh I am genuinely sorry, Mehak. 🥺</p>
+<p>Main ye sorry sirf tumhe manane ke liye nahi keh raha. Main sach mein chahta hoon ki apni galtiyon ko samjhun, unse seekhun aur khud ko ek better insaan banaun.</p>
+<p>Main ye promise nahi karunga ki kabhi galti nahi hogi, lekin itni koshish zaroor karunga ki gusse se pehle tumhari feelings ke baare mein sochun aur kisi bhi problem ko pyaar aur understanding se solve karun.</p>
+<p>Tumhari feelings matter karti hain, tumhari smile matter karti hai aur tumhari respect mere liye important hai.</p>
+<h3>I Am Truly Sorry, Mehak. ❤️</h3>
+<p style="color:#ffafd0;text-align:center">Please forgive me for the moments I could have handled better. 🫶</p>
+</div>
+</section>
+
+<section id="special">
+<div class="heading">Ek Special Si Baat... 🥹</div>
+<p class="subtitle">Ye baat mere dil ke bahut kareeb hai.</p>
+<div class="special-box">
+<div style="font-size:48px;margin-bottom:20px">🥺❤️</div>
+<h2 class="special-title">Mehak, Please...</h2>
+<p style="font-size:20px;color:#ffafd0">Mujhe kabhi chhod kar mat jaana...</p>
+<p>Main jaanta hoon ki sirf kehne se koi rishta perfect nahi hota. Uske liye pyaar ke saath trust, efforts, understanding aur ek doosre ki respect bhi zaroori hoti hai.</p>
+<p>Main nahi chahta ki hamare beech phir kabhi ego ya gussa humse hamari khushiyan cheen le. Agar kabhi narazgi ho, toh baat karke suljha lein. Agar kabhi mushkil waqt aaye, toh ek doosre ko samajhne ki koshish karein.</p>
+<p>Main chahta hoon ki agar tum bhi chaho, toh hum apne rishte ko ek nayi aur beautiful beginning dein. Is baar zyada maturity, zyada care aur zyada understanding ke saath.</p>
+<p>Main tumhe rokna ya tum par koi pressure nahi daalna chahta. Bas dil ki ek wish hai ki hum ek doosre ko itni aasani se na kho dein.</p>
+<p style="font-family:'Dancing Script';font-size:30px;color:#ffafd0">I wish we never give up on understanding each other. ❤️</p>
+</div>
+</section>
+
+<section>
+<div class="heading">A Little Love Note 💌</div>
+<p class="subtitle">Kuch feelings jo shayad words mein poori tarah nahi bata sakta...</p>
+<div class="love-note">
+<h3>Dear Mehak... ❤️</h3>
+<p>Tum meri life ka ek aisa hissa rahi ho jiske saath bahut saari yaadein judi hui hain. Kuch yaadein hamesha smile karwati hain aur kuch aankhon ko thoda emotional kar deti hain.</p>
+<p>Main jaanta hoon ki hamare beech sab kuch perfect nahi raha. Kabhi maine galtiyan ki hongi, kabhi tumse hui hongi. Kabhi hum ek doosre ko samajh nahi paaye, aur kabhi chhoti baatein bhi badi ban gayi.</p>
+<p>Main bas chahta hoon ki hum apne past se seekhein aur apne future ko aur beautiful banayein.</p>
+<p>Agar kabhi hamare beech phir se ek achhi shuruaat ho, toh main chahunga ki woh pehle se zyada mature, peaceful aur beautiful ho. Jahan pyaar ke saath trust ho, understanding ho aur ek doosre ki feelings ki respect ho.</p>
+<p>Aur agar zindagi humein alag raaste par bhi le jaaye, toh bhi meri wish rahegi ki tum hamesha khush raho, apne dreams poore karo aur life mein bahut aage badho.</p>
+<p><strong style="color:#ffafd0">You will always be a beautiful chapter of my life. ❤️</strong></p>
+<h3>With Lots of Love... 🌷</h3>
+</div>
+</section>
+
+<section>
+<div class="heading">For All The Years Ahead 🥹</div>
+<p class="subtitle">2027, 2028, 2029... aur uske baad ke saare saal.</p>
+<div class="story">
+<p>Meri wish hai ki aane wale har saal mein tumhari life aur beautiful hoti jaaye. Tumhe woh sab mile jiske liye tumne dil se mehnat ki hai.</p>
+<p>Aur agar kismat ne humein ek doosre ke saath phir se ek achha safar diya, toh main chahunga ki is baar hum apne rishte ko aur zyada care aur understanding ke saath sambhalein.</p>
+<p>Na unnecessary ego, na baar-baar purani baaton ko lekar hurt karna, na ek doosre ki feelings ko ignore karna. Bas honesty, loyalty, respect aur lots of happiness.</p>
+<p class="highlight">I hope our future becomes more beautiful than our past. Agar hum saath chalein, toh ek doosre ki khushi aur growth ka reason banein. ❤️</p>
+</div>
+</section>
+
+<section id="video">
+<div class="heading">A Special Video For You 🎬</div>
+<p class="subtitle">Mehak, tumhare liye kuch special hai... ❤️</p>
+<div class="video-box">
+<div class="video-icon">🎥❤️</div>
+<h2 class="special-title">A Little Surprise...</h2>
+<p>Is video mein tumhare liye kuch special hai. Dekhna zaroor! 🥹</p>
+<button onclick="openVideo()">Yahan Tap Karo ❤️</button>
+</div>
+</section>
+
+<!-- ANIMATED SCENE POPUP -->
+<div class="video-modal" id="videoModal" onclick="outsideClose(event)">
+<button class="video-close" onclick="closeVideo()">×</button>
+<div class="animation-frame">
+<div class="room">
+<div class="lamp"></div>
+
+<div class="photo photo-one"><img src="Snapchat-2106841132.jpg" alt="Ashu"></div>
+<div class="photo photo-two"><img src="Snapchat-422803910.jpg" alt="Mehak"></div>
+<div class="photo photo-three"><img src="Snapchat-911004208.jpg" alt="Our memory"></div>
+<div class="plant"></div>
+
+<div class="laptop-area">
+<div class="laptop-screen">
+<div class="camera"></div>
+<div class="screen-scene">
+<div class="stars"></div>
+<div class="moon"></div>
+
+<div class="romantic-lines">
+<p>Some people become our favourite memories... ❤️</p>
+<p>And some become our favourite dreams... ✨</p>
+<p>My favourite part of every year is YOU. 💗</p>
+</div>
+
+<div class="city">
+<div class="building"></div><div class="building"></div>
+<div class="building"></div><div class="building"></div>
+<div class="building"></div><div class="building"></div>
+<div class="building"></div><div class="building"></div>
+</div>
+
+<div class="wheel"><div class="wheel-center"></div></div>
+<div class="water"></div>
+<div class="year-label">OUR JOURNEY CONTINUES...</div>
+<div class="year-transition">2026 <span style="color:#ffcf7d">→</span> 2027</div>
+
+<div class="couple-stage">
+<div class="heart">♥</div>
+<div class="couple">
+
+<div class="person boy">
+<div class="name-tag">ME ❤️</div>
+<div class="head">
+<div class="hair"></div>
+<div class="face">
+<span class="eye left"></span><span class="eye right"></span>
+<span class="nose"></span><span class="smile"></span>
+</div>
+</div>
+<div class="neck"></div><div class="torso"></div>
+<div class="arm holding"></div><div class="arm free"></div><div class="hand"></div>
+<div class="legs"><div class="leg"></div><div class="leg"></div></div>
+</div>
+
+<div class="person girl">
+<div class="name-tag">YOU ❤️</div>
+<div class="head">
+<div class="hair"></div>
+<div class="face">
+<span class="eye left"></span><span class="eye right"></span>
+<span class="nose"></span><span class="smile"></span>
+</div>
+</div>
+<div class="neck"></div><div class="torso"></div>
+<div class="arm holding"></div><div class="arm free"></div><div class="hand"></div>
+<div class="legs"><div class="leg"></div><div class="leg"></div></div>
+</div>
+
+</div>
+<div class="couple-shadow"></div>
+</div>
+
+<div class="firework one"></div>
+<div class="firework two"></div>
+<div class="firework three"></div>
+<div class="final-message">HAPPY NEW YEAR 2027 ❤️</div>
+<div class="love-message">EVERY NEW YEAR, A NEW CHAPTER... ❤️</div>
+</div>
+</div>
+<div class="laptop-base"></div>
+</div>
+
+<div class="desk"></div>
+</div>
+</div>
+</div>
+
+<section>
+<div class="heading">One More Thing... 💌</div>
+<p class="subtitle">Ek chhota sa message jo tumhare liye hai.</p>
+<button onclick="openLetter()" id="letterBtn">Read My Message ❤️</button>
+<div class="letter" id="letter">
+<h3>Hey Mehak... 🦋</h3>
+<p>Naya saal hai, toh socha tumhare liye kuch achha likhun.</p>
+<p>I hope 2027 tumhari life ka one of the best years ho. Tum hamesha healthy raho, khush raho, apne goals achieve karo aur kabhi apni smile mat khona.</p>
+<p>Past mein jo bhi hua, usse ek lesson ki tarah lena. Kisi ke liye apni happiness mat khona aur kabhi khud ko kam mat samajhna.</p>
+<p>Thank you for all those memories, for the smiles, for the moments and even for the lessons.</p>
+<p>Agar kabhi humein ek naya chance mile, toh main chahunga ki hum ek doosre ko pehle se zyada achhe se samjhein.</p>
+<h3>Happy New Year, JAAN! ❤️</h3>
+</div>
+</section>
+
+<section>
+<div class="surprise">
+<div class="heading">A Secret For You 🎁</div>
+<p>Last mein tumhare liye ek chhoti si baat chhupayi hai... Open karogi? 🥹</p>
+<button onclick="reveal()">Open My Secret ❤️</button>
+<div id="secret">
+<h2>I LOVE YOU SO MUCH BABU ❤️</h2>
+<p>Chahe kitni bhi dooriyan kyun na ho, tumhari happiness ke liye meri wish hamesha rahegi.</p>
+<p>Stay Happy, Stay Blessed & Keep Smiling. 🦋</p>
+<p style="font-family:'Dancing Script';font-size:30px;color:#ffafd0">Happy New Year 2027! 💗</p>
+</div>
+</div>
+</section>
+
+<footer>
+Made with <span>❤️</span> and lots of feelings.<br>
+A little website, a lot of emotions.<br><br>
+For My Love | Happy New Year 2027 ✨
+</footer>
+
+<script>
+const particleBox=document.getElementById('particles');
+
+function createHeart(){
+ const heart=document.createElement('div');
+ heart.className='heart';
+ heart.innerHTML=['♥','♡','✦','💗'][Math.floor(Math.random()*4)];
+ heart.style.left=Math.random()*100+'%';
+ heart.style.fontSize=(12+Math.random()*22)+'px';
+ heart.style.animationDuration=(6+Math.random()*8)+'s';
+ particleBox.appendChild(heart);
+ setTimeout(()=>heart.remove(),14000);
+}
+setInterval(createHeart,450);
+
+function goTo(id){
+ document.getElementById(id).scrollIntoView({behavior:'smooth'});
+}
+
+function openVideo(){
+ document.getElementById('videoModal').style.display='flex';
+ document.body.style.overflow='hidden';
+}
+
+function closeVideo(){
+ document.getElementById('videoModal').style.display='none';
+ document.body.style.overflow='auto';
+}
+
+function outsideClose(event){
+ if(event.target.id==='videoModal') closeVideo();
+}
+
+document.addEventListener('keydown',function(event){
+ if(event.key==='Escape') closeVideo();
+});
+
+function openLetter(){
+ const letter=document.getElementById('letter');
+ letter.style.display='block';
+ document.getElementById('letterBtn').innerText='Message Opened ❤️';
+ letter.scrollIntoView({behavior:'smooth',block:'center'});
+}
+
+function reveal(){
+ document.getElementById('secret').style.display='block';
+ launchConfetti();
+}
+
+function launchConfetti(){
+ for(let i=0;i<70;i++){
+  const el=document.createElement('div');
+  el.innerHTML=['❤️','✨','🎉','💗','🌸'][Math.floor(Math.random()*5)];
+  el.style.position='fixed';
+  el.style.left=Math.random()*100+'vw';
+  el.style.top='-30px';
+  el.style.fontSize=(15+Math.random()*20)+'px';
+  el.style.zIndex='999';
+  el.style.pointerEvents='none';
+  document.body.appendChild(el);
+  const duration=2000+Math.random()*2500;
+  el.animate([
+   {transform:'translateY(0) rotate(0deg)',opacity:1},
+   {transform:'translateY(110vh) rotate(720deg)',opacity:0}
+  ],{duration:duration,easing:'ease-in'});
+  setTimeout(()=>el.remove(),duration);
+ }
+}
+</script>
+</body>
+</html>
